@@ -1,11 +1,9 @@
 Welcome to the protonfixes wiki!
 
-### [Installation](https://github.com/simons-public/protonfixes/wiki/Installation)
+### [List of Fixes](https://github.com/mrjackv/protonfixes/wiki/List-Of-Fixes)
 
-### [List of Fixes](https://github.com/simons-public/protonfixes/wiki/List-Of-Fixes)
+### [Writing Game Fixes](https://github.com/mrjackv/protonfixes/wiki/Writing-Gamefixes)
 
-### [Writing Game Fixes](https://github.com/simons-public/protonfixes/wiki/Writing-Gamefixes)
+### [Known Issues](https://github.com/mrjackv/protonfixes/wiki/Known-Issues)
 
-### [Known Issues](https://github.com/simons-public/protonfixes/wiki/Known-Issues)
-
-### [Blacklisting](https://github.com/simons-public/protonfixes/wiki/Blacklist)
+### [Blacklisting](https://github.com/mrjackv/protonfixes/wiki/Blacklist)
