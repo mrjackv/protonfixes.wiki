@@ -1,5 +1,4 @@
 - Age Of Empire 3: Complete Collection (105450)
-- Age of Empires 2 HD Edition (221380)
 - Age of Mythology: Extended Edition (266840)
 - A Hat in Time (253230)
 - Banished (242920)
@@ -7,12 +6,18 @@
 - Batman Arkham City (200260)
 - Battlefield: Bad Company 2 (24960)
 - BioShock 2 Remastered (409720)
+- BIT.TRIP RUNNER (63710)
+- Borderlands 2 (49520)
 - Call of Duty (2620)
+- Chantelise - A Tale of Two Sisters (70420)
 - Chronophantasma Extend (388750)
 - Civilization 4 (Beyond the Sword) (8800)
+- Crashday Redline Edition (508980)
 - Crysis (17300)
 - Cuphead (268910)
 - Dark Sould Prepare To Die Edition (211420)
+- Dark Souls Remastered (570940)
+- Divinity Original Sin 2 (435150)
 - DMC Devil May Cry (220440)
 - Doom 2016 (379720)
 - EVE Online (8500)
@@ -21,39 +26,39 @@
 - Fallout: New Vegas (22380)
 - FINAL FANTASY IX (377840)
 - Forts (410900)
-- Grand Theft Auto V (271590)
 - Killer is Dead at Launch (261110)
 - Little Nightmares (424840)
+- Metal Slug 2 (366260)
+- Metal Slug 3 (250180)
+- Metal Slug (366250)
 - Oddworld: Abe's Oddysee (15700)
 - Oddworld: Munch's Oddysee (15740)
 - Order of Battle: World War II (312450)
+- PixARK (593600)
 - Plants vs. Zombies: Game of the Year (3590)
 - Portal Knights (374040)
+- Potatoman Seeks the Troof (328500)
 - Puyo Puyo Tetris (546050)
+- Recettear: An Item Shop's Tale (70400)
+- Retro/Grade (222660)
 - RiME (493200)
 - Rise of Nations: Extended Edition (287450)
 - Rising Storm/Red Orchestra 2 Multiplayer (35450)
+- Sacred 2 Gold (225640)
 - Serious Sam Double D XXL (111600)
+- Serious Sam: The Random Encounter (201480)
 - Sleeping Dogs: Definitive Edition (307690)
 - Spacewar (480)
 - STAR WARS Jedi Knight II - Jedi Outcast (6030)
 - STAR WARS Jedi Knight - Jedi Academy (6020)
+- Stealth Inc 2: A Game of Clones (329380)
+- Strange Brigade (312670)
 - Styx: Master of Shadows (242640)
 - SUGURI 2 (390710)
 - Tesla Effect (261510)
 - The Evil Within (268050)
+- Thief 2 (211740)
+- Thief Gold (211600)
 - Titan Quest Anniversary Edition (475150)
 - Tomb Raider I (224960)
 - You Need a Budget 4 (227320)
-
-```bash
-# generate gamelist
-for i in protonfixes/gamefixes/*.py; do head -q -n1 "$i" |\
-sed \
--e 's/"""//g' \
--e 's/\s\?Game fix\( for\)\?\s//' \
--e 's/\s\?([0-9]\+)//' \
--e "s/$/ \($(basename "$i" .py)\)/" \
--e 's/^/- /';
-done | sort
-```
